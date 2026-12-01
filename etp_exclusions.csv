@@ -1844,7 +1844,7 @@ FLMX,etf_flag,Franklin FTSE Mexico ETF
 FLN,etf_flag,First Trust Latin America AlphaDEX Fund
 FLOT,etf_flag,iShares Floating Rate Bond ETF
 FLOW,etf_flag,Global X U.S. Cash Flow Kings 100 ETF
-FLQL,etf_flag,Franklin U.S. Large Cap Multifactor Index ETF
+FLQL,etf_flag,Franklin Core U.S. Enhanced Equity ETF
 FLQM,etf_flag,Franklin U.S. Mid Cap Multifactor Index ETF
 FLQS,etf_flag,Franklin U.S. Small Cap Multifactor Index ETF
 FLRG,etf_flag,Fidelity U.S. Multifactor ETF
@@ -2312,7 +2312,6 @@ HFIX,etf_flag,Nomura High Yield Total Return ETF
 HFMF,etf_flag,Unlimited HFMF Managed Futures ETF
 HFND,etf_flag,Unlimited HFND Multi-Strategy Return Tracker ETF
 HFSI,etf_flag,Hartford Strategic Income ETF
-HFSP,etf_flag,TradersAI Large Cap Equity & Cash ETF
 HFXI,etf_flag,NYLIM FTSE International Equity Currency Neutral ETF
 HGER,etf_flag,Harbor Commodity All-Weather Strategy ETF
 HGRO,etf_flag,Hedgeye Quality Growth ETF
