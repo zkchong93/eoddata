@@ -114,6 +114,7 @@ AGGH,etf_flag,Simplify Aggregate Bond ETF
 AGGM,etf_flag,iShares 1-10 Year U.S. Aggregate Bond ETF
 AGGS,etf_flag,Harbor Disciplined Bond ETF
 AGGY,etf_flag,WisdomTree Yield Enhanced U.S. Aggregate Bond Fund
+AGII,etf_flag,REX AI Growth & Income ETF
 AGIQ,etf_flag,SoFi Agentic AI ETF
 AGIX,etf_flag,KraneShares Public-Private AI & Technology ETF
 AGMI,etf_flag,Themes Silver Miners ETF
@@ -855,6 +856,7 @@ CGHY,etf_flag,Capital Group High Yield Bond ETF
 CGIB,etf_flag,Capital Group International Bond ETF (USD-Hedged)
 CGIC,etf_flag,Capital Group International Core Equity ETF
 CGIE,etf_flag,Capital Group International Equity ETF
+CGII,etf_flag,REX Crypto Growth & Income ETF
 CGMI,etf_flag,Capital Group Multi-Asset Income ETF
 CGMM,etf_flag,Capital Group U.S. Small and Mid Cap ETF
 CGMS,etf_flag,Capital Group U.S. Multi-Sector Income ETF
@@ -976,6 +978,7 @@ CPNJ,etf_flag,Calamos Nasdaq - 100 Structured Alt Protection ETF -June
 CPNM,etf_flag,Calamos Nasdaq-100 Structured Alt Protection ETF - March
 CPNQ,etf_flag,Calamos Nasdaq-100 Structured Alt Protection ETF December
 CPNS,etf_flag,Calamos Nasdaq-100 Structured Alt Protection ETF  September
+CPQL,etf_flag,Counterpoint Quantitative Large Equity ETF
 CPRA,etf_flag,Calamos Russell 2000 Structured Alt Protection ETF - April
 CPRJ,etf_flag,Calamos Russell 2000 Structured Alt Protection ETF  July
 CPRO,etf_flag,Calamos Russell 2000 Structured Alt Protection ETF - October
@@ -1237,6 +1240,7 @@ DIEM,etf_flag,Franklin Emerging Market Core Dividend Tilt Index ETF
 DIG,etf_flag,ProShares Ultra Energy
 DIHP,etf_flag,Dimensional International High Profitability ETF
 DIM,etf_flag,WisdomTree International MidCap Dividend Fund
+DINK,etf_flag,Roundhill S&P 500 Defensive Income ETF
 DINT,etf_flag,Davis Select International ETF
 DIPR,etf_flag,Corgi Space & Satellite Communications ETF
 DIPS,etf_flag,YieldMax Short NVDA Option Income Strategy ETF
@@ -1300,6 +1304,7 @@ DRAL,etf_flag,Defiance Daily Target 2X Long DRAM ETF
 DRAM,etf_flag,Roundhill Memory ETF
 DRAY,etf_flag,YieldMax DKNG Option Income Strategy ETF
 DRES,etf_flag,GMO Domestic Resilience ETF
+DRFT,etf_flag,The Sector Rotation Long/Short ETF
 DRGN,etf_flag,Themes China Generative Artificial Intelligence ETF
 DRIP,etf_flag,Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF
 DRIV,etf_flag,Global X Autonomous & Electric Vehicles ETF
@@ -1785,6 +1790,7 @@ FIDU,etf_flag,Fidelity MSCI Industrials Index ETF
 FIFT,etf_flag,HCM Select 50 ETF
 FIGB,etf_flag,Fidelity Investment Grade Bond ETF
 FIGG,etf_flag,Leverage Shares 2x Long FIG Daily ETF
+FII,etf_flag,REX FANG & Innovation Growth & Income ETF
 FIIG,etf_flag,First Trust Intermediate Duration Investment Grade Corporate ETF
 FIMU,etf_flag,Fidelity Intermediate Municipal Income ETF
 FINA,etf_flag,Fidelity MSCI North American Subset Index ETF
@@ -2200,10 +2206,12 @@ GRW,etf_flag,TCW Durable Growth ETF
 GSC,etf_flag,Goldman Sachs Small Cap Equity ETF
 GSCZ,etf_flag,Goldman Sachs Securitized Income ETF
 GSEE,etf_flag,Goldman Sachs MarketBeta Emerging Markets Equity ETF
+GSEF,etf_flag,GuideStone Funds Equity Index ETF
 GSEP,etf_flag,FT Vest U.S. Equity Moderate Buffer ETF - September
 GSEU,etf_flag,Goldman Sachs ActiveBeta Europe Equity ETF
 GSEW,etf_flag,Goldman Sachs Equal Weight U.S. Large Cap Equity ETF
 GSG,etf_flag,iShares GSCI Commodity-Indexed Trust Fund
+GSGF,etf_flag,GuideStone Funds Growth Equity Index ETF
 GSGO,etf_flag,Goldman Sachs Growth Opportunities ETF
 GSIB,etf_flag,Themes Global Systemically Important Banks ETF
 GSID,etf_flag,Goldman Sachs MarketBeta International Equity ETF
@@ -2217,7 +2225,9 @@ GSSC,etf_flag,GS ActiveBeta U.S. Small Cap Equity ETF
 GSST,etf_flag,Goldman Sachs Ultra Short Bond ETF
 GSUI,etf_flag,Grayscale Sui Staking ETF
 GSUS,etf_flag,Goldman Sachs MarketBeta U.S. Equity ETF
+GSVF,etf_flag,GuideStone Funds Value Equity Index ETF
 GSWO,etf_flag,Goldman Sachs ActiveBeta World Equity ETF
+GSXF,etf_flag,GuideStone Funds International Equity Index ETF
 GSY,etf_flag,Invesco Ultra Short Duration ETF
 GTEK,etf_flag,Goldman Sachs Future Tech Leaders Equity ETF
 GTIP,etf_flag,Goldman Sachs Access Inflation Protected USD Bond ETF
@@ -2468,7 +2478,6 @@ IBIM,etf_flag,iShares iBonds Oct 2036 Term TIPS ETF
 IBIT,etf_flag,iShares Bitcoin Trust ETF
 IBLC,etf_flag,iShares Blockchain and Tech ETF
 IBLY,etf_flag,FT Vest Equity Target Income Plus 0-3 Month Treasury ETF
-IBMO,etf_flag,iShares iBonds Dec 2026 Term Muni Bond ETF
 IBMP,etf_flag,iShares iBonds Dec 2027 Term Muni Bond ETF
 IBMQ,etf_flag,iShares iBonds Dec 2028 Term Muni Bond ETF
 IBMR,etf_flag,iShares iBonds Dec 2029 Term Muni Bond ETF
@@ -2877,7 +2886,7 @@ JPIB,etf_flag,JPMorgan International Bond Opportunities ETF
 JPIE,etf_flag,JPMorgan Income ETF
 JPIN,etf_flag,JPMorgan Diversified Return International Equity ETF
 JPLD,etf_flag,JPMorgan Limited Duration Bond ETF
-JPMB,etf_flag,JPMorgan USD Emerging Markets Sovereign Bond ETF
+JPMB,etf_flag,JPMorgan Active USD Emerging Markets Bond ETF
 JPME,etf_flag,JPMorgan Diversified Return U.S. Mid Cap Equity ETF
 JPND,etf_flag,MicroSectors -3x Short Japan ETNs
 JPNU,etf_flag,MicroSectors 3x Long Japan ETNs
@@ -3483,6 +3492,7 @@ NCPB,etf_flag,Nuveen Core Plus Bond ETF
 NDAA,etf_flag,Ned Davis Research 360 Dynamic Allocation ETF
 NDEC,etf_flag,Innovator Growth-100 Power Buffer ETF - December
 NDIA,etf_flag,Global X India Active ETF
+NDII,etf_flag,REX Nasdaq-100 Growth & Income ETF
 NDIV,etf_flag,Amplify Energy & Natural Resources Covered Call ETF
 NDOW,etf_flag,Anydrus Advantage ETF
 NEAR,etf_flag,iShares Short Duration Bond Active ETF
