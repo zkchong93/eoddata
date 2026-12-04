@@ -86,6 +86,7 @@ ADIV,etf_flag,Guinness Atkinson Asia Pacific Dividend Builder ETF
 ADME,etf_flag,Aptus Drawdown Managed Equity ETF
 ADPV,etf_flag,Adaptiv Select ETF
 ADVE,etf_flag,Matthews Asia Dividend Active ETF
+AECO,etf_flag,Wedbush Analog Economy ETF
 AEHG,etf_flag,Leverage Shares 2X Long AEHR Daily ETF
 AEMC,etf_flag,Harbor AlphaEdge Mid Cap Core ETF
 AEMG,etf_flag,Harbor AlphaEdge Mid Cap Growth ETF
@@ -978,6 +979,7 @@ CPNJ,etf_flag,Calamos Nasdaq - 100 Structured Alt Protection ETF -June
 CPNM,etf_flag,Calamos Nasdaq-100 Structured Alt Protection ETF - March
 CPNQ,etf_flag,Calamos Nasdaq-100 Structured Alt Protection ETF December
 CPNS,etf_flag,Calamos Nasdaq-100 Structured Alt Protection ETF  September
+CPQI,etf_flag,Counterpoint Quantitative International Equity ETF
 CPQL,etf_flag,Counterpoint Quantitative Large Equity ETF
 CPRA,etf_flag,Calamos Russell 2000 Structured Alt Protection ETF - April
 CPRJ,etf_flag,Calamos Russell 2000 Structured Alt Protection ETF  July
@@ -1134,6 +1136,7 @@ DDIV,etf_flag,First Trust Dorsey Wright Momentum & Dividend ETF
 DDLS,etf_flag,WisdomTree Dynamic International SmallCap Equity Fund
 DDM,etf_flag,ProShares Ultra Dow30
 DDNQ,etf_flag,Innovator Growth-100 Dual Directional 5 Buffer ETF - Quarterly
+DDRX,etf_flag,Themes Memory ETF
 DDSQ,etf_flag,Innovator Equity Dual Directional 5 Buffer ETF - Quarterly
 DDTA,etf_flag,Innovator Equity Dual Directional 10 Buffer ETF - April
 DDTD,etf_flag,Innovator Equity Dual Directional 10 Buffer ETF - December
@@ -1678,6 +1681,7 @@ FCA,etf_flag,First Trust China AlphaDEX Fund
 FCAL,etf_flag,First Trust California Municipal High income ETF
 FCBD,etf_flag,Frontier Asset Core Bond ETF
 FCEF,etf_flag,First Trust Income Opportunities ETF
+FCEX,etf_flag,Tradr 2X Long FCEL Daily ETF
 FCFY,etf_flag,First Trust S&P 500 Diversified Free Cash Flow ETF
 FCG,etf_flag,First Trust Natural Gas ETF
 FCLD,etf_flag,Fidelity Cloud Computing ETF
@@ -2850,6 +2854,7 @@ JHMU,etf_flag,John Hancock Dynamic Municipal Bond ETF
 JHPI,etf_flag,John Hancock Preferred Income ETF
 JHSC,etf_flag,John Hancock Multifactor Small Cap ETF
 JIDE,etf_flag,JPMorgan International Dynamic ETF
+JIDG,etf_flag,John Hancock International Dynamic Growth Select ETF
 JIG,etf_flag,JPMorgan International Growth ETF
 JIII,etf_flag,Janus Henderson Income ETF
 JINT,etf_flag,Janus Henderson International Core Alpha ETF
@@ -3236,6 +3241,7 @@ MEM,etf_flag,Matthews Emerging Markets Equity Active ETF
 MEMA,etf_flag,Man Active Emerging Markets Alternative ETF
 MEME,etf_flag,Roundhill Meme Stock ETF
 MEMS,etf_flag,Matthews Emerging Markets Discovery Active ETF
+MEMT,etf_flag,Tradr Triple Threat 2X Long Memory Daily ETF
 MEMX,etf_flag,Matthews Emerging Markets ex China Active ETF
 METD,etf_flag,Direxion Daily META Bear 1X ETF
 METG,etf_flag,Leverage Shares 2X Long META Daily ETF
@@ -3305,6 +3311,7 @@ MLPI,etf_flag,NEOS MLP & Energy Infrastructure High Income ETF
 MLPR,etf_flag,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN
 MLPX,etf_flag,Global X MLP & Energy Infrastructure ETF
 MLRG,etf_flag,iShares MSCI USA ETF
+MLRX,etf_flag,iShares MSCI USA Select Screened ETF
 MMAR,etf_flag,Pacer Swan SOS Moderate March ETF
 MMAX,etf_flag,iShares Large Cap Max Buffer Mar ETF
 MMAY,etf_flag,Pacer Swan SOS Moderate (May) ETF
@@ -3356,6 +3363,7 @@ MRGR,etf_flag,ProShares Merger ETF
 MRNX,etf_flag,Defiance Daily Target 2X Long MRNA ETF
 MRNY,etf_flag,YieldMax MRNA Option Income Strategy ETF
 MRSK,etf_flag,Toews Agility Shares Managed Risk ETF
+MRVQ,etf_flag,Tradr 2X Short MRVL Daily ETF
 MRVU,etf_flag,Direxion Daily MRVL Bull 2X ETF
 MRVX,etf_flag,Corgi MRVL 2x Daily ETF
 MSBT,etf_flag,Common Units of Beneficial Interest of Morgan Stanley Bitcoin Trust
@@ -3635,6 +3643,7 @@ OACP,etf_flag,OneAscent Core Plus Bond ETF
 OAEM,etf_flag,OneAscent Emerging Markets ETF
 OAIM,etf_flag,OneAscent International Equity ETF
 OAIW,etf_flag,OpenAI Lab Ecosystem ETF
+OAKB,etf_flag,Oakmark Bond Fund: ETF Class Shares
 OAKG,etf_flag,Oakmark Global Large Cap ETF
 OAKI,etf_flag,Oakmark International Large Cap ETF
 OAKL,etf_flag,Oakmark U.S. Concentrated ETF
@@ -3701,6 +3710,7 @@ OPEX,etf_flag,Tradr 2X Long OPEN Daily ETF
 OPPE,etf_flag,WisdomTree European Opportunities Fund
 OPPG,etf_flag,WisdomTree GeoAlpha Opportunities Fund
 OPPJ,etf_flag,WisdomTree Japan Opportunities Fund
+OPTC,etf_flag,Themes Optical ETF
 OPTO,etf_flag,Tuttle Capital Photonics Income Blast ETF
 OPTZ,etf_flag,Optimize Strategy Index ETF
 ORAC,etf_flag,Corgi ORCL 2x Daily ETF
@@ -3820,6 +3830,7 @@ PEXL,etf_flag,Pacer US Export Leaders ETF
 PEY,etf_flag,Invesco High Yield Equity Dividend Achievers ETF
 PEZ,etf_flag,Invesco Dorsey Wright Consumer Cyclicals Momentum ETF
 PFDE,etf_flag,Pathfinder Disciplined US Equity ETF
+PFDM,etf_flag,Pathfinder Disciplined Midcap Equity ETF
 PFEB,etf_flag,Innovator U.S. Equity Power Buffer ETF - February
 PFF,etf_flag,iShares Preferred and Income Securities ETF
 PFFA,etf_flag,Virtus InfraCap U.S. Preferred Stock ETF
@@ -4176,6 +4187,7 @@ QTUM,etf_flag,Defiance Quantum ETF
 QTUP,etf_flag,Defiance Long Pure Quantum ETF
 QUA,etf_flag,Corgi QBTS 2x Daily ETF
 QUAL,etf_flag,iShares MSCI USA Quality Factor ETF
+QUAT,etf_flag,Tradr Triple Threat 2X Long Quantum Daily ETF
 QUBX,etf_flag,Tradr 2X Long QUBT Daily ETF
 QUIZ,etf_flag,Zacks Quality International ETF
 QUS,etf_flag,State Street SPDR MSCI USA StrategicFactors ETF
@@ -4679,6 +4691,7 @@ SPAB,etf_flag,State Street SPDR Portfolio Aggregate Bond Index ETF
 SPAL,etf_flag,GraniteShares 2x Long SpaceX Daily ETF
 SPAM,etf_flag,Themes Cybersecurity ETF
 SPAQ,etf_flag,Horizon Kinetics SPAC Active ETF
+SPAT,etf_flag,Tradr Triple Threat 2X Long Space Daily ETF
 SPAX,etf_flag,T-REX 2X Long SPCX Daily Target ETF
 SPBC,etf_flag,Simplify US Equity PLUS Bitcoin Strategy ETF
 SPBO,etf_flag,State Street SPDR Portfolio Corporate Bond Index ETF
@@ -5398,6 +5411,7 @@ VIOV,etf_flag,Vanguard S&P Small-Cap 600 Value ETF
 VIS,etf_flag,Vanguard Industrials ETF
 VIXM,etf_flag,VIX Mid-Term Futures ETF
 VIXY,etf_flag,VIX Short-Term Futures ETF
+VLOX,etf_flag,Tradr 2X Long VLO Daily ETF
 VLU,etf_flag,State Street SPDR S&P 1500 Value Tilt ETF
 VLUE,etf_flag,iShares MSCI USA Value Factor ETF
 VMAX,etf_flag,Hartford US Value ETF
@@ -5704,6 +5718,7 @@ XPEG,etf_flag,Leverage Shares 2X Long XPEV Daily ETF
 XPH,etf_flag,State Street SPDR S&P Pharmaceuticals ETF
 XPND,etf_flag,First Trust Expanded Technology ETF
 XPP,etf_flag,ProShares Ultra FTSE China 50
+XPU,etf_flag,KICK CPU Index ETF
 XQBT,etf_flag,Amplify Top 10 Quantum ETF
 XQQI,etf_flag,NEOS Boosted Nasdaq-100 High Income ETF
 XQTM,etf_flag,Corgi Quantum Computing 2x Daily ETF
@@ -5749,6 +5764,7 @@ XUSM,etf_flag,MarketDesk International Momentum ETF
 XUSP,etf_flag,Innovator Uncapped Accelerated U.S. Equity ETF
 XV,etf_flag,Simplify Target 15 Distribution ETF
 XVAD,etf_flag,FT Vest AMD & Target Income ETF
+XVAI,etf_flag,FT Vest ANT & Target Income ETF
 XVAP,etf_flag,FT Vest AAPL & Target Income ETF
 XVAZ,etf_flag,FT Vest AMZN & Target Income ETF
 XVGL,etf_flag,FT Vest GOOG & Target Income ETF
