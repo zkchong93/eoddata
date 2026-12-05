@@ -971,10 +971,10 @@ COZX,etf_flag,Tradr 2X Long CORZ Daily ETF
 CPAG,etf_flag,F/m Compoundr U.S. Aggregate Bond ETF
 CPAI,etf_flag,Counterpoint Quantitative Equity ETF
 CPER,etf_flag,United States Copper Index Fund ETV
-CPHY,etf_flag,F/m Compoundr High Yield Bond ETF
 CPII,etf_flag,American Beacon Ionic Inflation Protection ETF
 CPLB,etf_flag,NYLIM MacKay Core Plus Bond ETF
 CPLS,etf_flag,AB Core Plus Bond ETF
+CPMN,etf_flag,WisdomTree Efficient Copper Plus Copper Miners Fund
 CPNJ,etf_flag,Calamos Nasdaq - 100 Structured Alt Protection ETF -June
 CPNM,etf_flag,Calamos Nasdaq-100 Structured Alt Protection ETF - March
 CPNQ,etf_flag,Calamos Nasdaq-100 Structured Alt Protection ETF December
@@ -2425,6 +2425,7 @@ HYSA,etf_flag,BondBloxx High Yield Income ETF
 HYSD,etf_flag,Columbia Short Duration High Yield ETF
 HYTI,etf_flag,FT Vest High Yield & Target Income ETF
 HYTR,etf_flag,Counterpoint High Yield Trend ETF
+HYUG,etf_flag,Leverage Shares Hyundai Group ETF
 HYUP,etf_flag,Xtrackers High Beta High Yield Bond ETF
 HYXF,etf_flag,iShares ESG Advanced High Yield Corporate Bond ETF
 HYZD,etf_flag,WisdomTree Interest Rate Hedged High Yield Bond Fund
@@ -4399,6 +4400,7 @@ SAGP,etf_flag,Strategas Global Policy Opportunities ETF
 SALI,etf_flag,Schroders US Autocallable Ladder Income ETF
 SAMM,etf_flag,Strategas Macro Momentum ETF
 SAMT,etf_flag,Strategas Macro Thematic Opportunities ETF
+SAMU,etf_flag,Leverage Shares Samsung Group ETF
 SAPH,etf_flag,SAP SE ADRhedged
 SARK,etf_flag,Tradr 1X Short Innovation Daily ETF
 SASS,etf_flag,M.D. Sass Concentrated Value ETF
@@ -4579,6 +4581,7 @@ SJNK,etf_flag,State Street SPDR Bloomberg Short Term High Yield Bond ETF
 SK,etf_flag,Corgi SK hynix 2x Daily ETF
 SKDD,etf_flag,GraniteShares 2x Short SK Hynix Daily ETF
 SKF,etf_flag,ProShares UltraShort Financials
+SKHH,etf_flag,Leverage Shares SK Group ETF
 SKHL,etf_flag,Direxion Daily SK Hynix Bull 2X ETF
 SKHQ,etf_flag,Leverage Shares 2X Short Sk Hynix Daily ETF
 SKHU,etf_flag,ProShares Ultra SK hynix
@@ -4960,7 +4963,6 @@ THLV,etf_flag,THOR Equal Weight Low Volatility ETF
 THMR,etf_flag,THOR AdaptiveRisk Dynamic ETF
 THMZ,etf_flag,Lazard Equity Megatrends ETF
 THNQ,etf_flag,ROBO Global Artificial Intelligence ETF
-THNR,etf_flag,Amplify Weight Loss Drug & Treatment ETF
 THOR,etf_flag,Thornburg Premium Income Builder ETF
 THRO,etf_flag,iShares U.S. Thematic Rotation Active ETF
 THRU,etf_flag,Tema Commodity Infrastructure ETF
@@ -5197,7 +5199,6 @@ UCOP,etf_flag,ProShares Ultra Copper K-1 Free ETF
 UCRD,etf_flag,VictoryShares Corporate Bond ETF
 UCTX,etf_flag,Corgi UCTT 2x Daily ETF
 UDEC,etf_flag,Innovator U.S. Equity Ultra Buffer ETF - December
-UDI,etf_flag,USCF Dividend Income Fund
 UDIV,etf_flag,Franklin U.S. Core Dividend Tilt Index ETF
 UDN,etf_flag,Invesco DB USD Index Bearish ETF
 UDOW,etf_flag,ProShares UltraPro Dow30
