@@ -1643,6 +1643,7 @@ EYEG,etf_flag,AB Corporate Bond ETF
 EYES,etf_flag,Corgi Data & Surveillance ETF
 EYLD,etf_flag,Cambria Emerging Shareholder Yield ETF
 EZA,etf_flag,iShares MSCI South Africa Index Fund
+EZAI,etf_flag,AlphaDroid NextGen Defensive Momentum ETF
 EZBC,etf_flag,Franklin Templeton Digital Holdings Trust Shares of Franklin Bitcoin ETF
 EZET,etf_flag,Franklin Ethereum ETF
 EZJ,etf_flag,ProShares Ultra MSCI Japan
@@ -1650,6 +1651,7 @@ EZM,etf_flag,WisdomTree U.S. MidCap Fund
 EZMO,etf_flag,AlphaDroid Broad Markets Momentum ETF
 EZPZ,etf_flag,Franklin Crypto Index ETF
 EZRO,etf_flag,AlphaDroid Defensive Sector Rotation ETF
+EZSX,etf_flag,AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF
 EZU,etf_flag,iShares MSCI Eurozone ETF
 FAAA,etf_flag,Fidelity AAA CLO ETF
 FAAR,etf_flag,First Trust Alternative Absolute Return Strategy ETF
@@ -2319,6 +2321,7 @@ HERO,etf_flag,Global X Video Games & Esports ETF
 HEWJ,etf_flag,iShares Currency Hedged MSCI Japan ETF
 HEZU,etf_flag,iShares Currency Hedged MSCI Eurozone ETF
 HF,etf_flag,DGA Core Plus Absolute Return ETF
+HFA,etf_flag,NAA Allocation ETF
 HFEQ,etf_flag,Unlimited HFEQ Equity Long/Short ETF
 HFGM,etf_flag,Unlimited HFGM Global Macro ETF
 HFGO,etf_flag,Hartford Large Cap Growth ETF
@@ -4423,6 +4426,7 @@ SCDS,etf_flag,JPMorgan Fundamental Data Science Small Core ETF
 SCDV,etf_flag,Bahl & Gaynor Small Cap Dividend ETF
 SCEC,etf_flag,Sterling Capital Enhanced Core Bond ETF
 SCEP,etf_flag,Sterling Capital Hedged Equity Premium Income ETF
+SCFL,etf_flag,Sterling Capital Large Cap Value Focused Factor ETF
 SCHA,etf_flag,Schwab U.S. Small-Cap ETF
 SCHB,etf_flag,Schwab U.S. Broad Market ETF
 SCHC,etf_flag,Schwab International Small-Cap Equity ETF
@@ -4452,14 +4456,17 @@ SCLZ,etf_flag,Swan Enhanced Dividend Income ETF
 SCMB,etf_flag,Schwab Municipal Bond ETF
 SCMC,etf_flag,Sterling Capital Multi-Strategy Income ETF
 SCMY,etf_flag,Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series
+SCNC,etf_flag,Sterling Capital North Carolina Intermediate Tax-Free ETF
 SCNM,etf_flag,Sterling Capital National Municipal Bond ETF
 SCO,etf_flag,ProShares UltraShort Bloomberg Crude Oil
 SCOP,etf_flag,Sprott Physical Copper Trust Units
 SCOW,etf_flag,Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF
 SCSB,etf_flag,Sterling Capital Short Duration Bond ETF
 SCSE,etf_flag,Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series
+SCSV,etf_flag,Sterling Capital Small Cap Value ETF
 SCUB,etf_flag,Sterling Capital Ultra Short Bond ETF
 SCUS,etf_flag,Schwab Ultra-Short Income ETF
+SCVA,etf_flag,Sterling Capital Virginia Intermediate Tax-Free ETF
 SCYB,etf_flag,Schwab High Yield Bond ETF
 SCZ,etf_flag,iShares MSCI EAFE Small-Cap ETF
 SDC,etf_flag,KICK Space Data Center & Infrastructure Index ETF
