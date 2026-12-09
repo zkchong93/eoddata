@@ -759,6 +759,7 @@ CABZ,etf_flag,"Roundhill Robotaxi, Autonomous Vehicles & Technology ETF"
 CAFG,etf_flag,Pacer US Small Cap Cash Cows Growth Leaders ETF
 CAFX,etf_flag,Congress Intermediate Bond ETF
 CAGE,etf_flag,Calamos Autocallable Growth ETF
+CAGQ,etf_flag,Calamos Nasdaq Autocallable Growth ETF
 CAIE,etf_flag,Calamos Autocallable Income ETF
 CAIQ,etf_flag,Calamos Nasdaq Autocallable Income ETF
 CALF,etf_flag,Pacer US Small Cap Cash Cows ETF
@@ -812,6 +813,7 @@ CBXY,etf_flag,Calamos Bitcoin 90 Series Structured Alt Protection ETF - July
 CCEF,etf_flag,Calamos CEF Income & Arbitrage ETF
 CCFE,etf_flag,Concourse Capital Focused Equity ETF
 CCHP,etf_flag,Global X China Semiconductor ETF
+CCLO,etf_flag,Carbon Collective Long Horizon Core Equity ETF
 CCML,etf_flag,Roundhill MLCC & Electronic Components ETF
 CCNR,etf_flag,ALPS/CoreCommodity Natural Resources ETF
 CCOM,etf_flag,Simplify Chinese Commodities Strategy No K-1 ETF
@@ -2109,6 +2111,7 @@ GHTA,etf_flag,Goose Hollow Tactical Allocation ETF
 GHYB,etf_flag,Goldman Sachs Access High Yield Corporate Bond ETF
 GHYG,etf_flag,iShares US & Intl High Yield Corp Bond ETF
 GIAX,etf_flag,Nicholas Global Equity and Income ETF
+GICP,etf_flag,Guggenheim Core Plus Bond ETF
 GIEQ,etf_flag,Goldman Sachs Data Enhanced International Equity ETF
 GIGB,etf_flag,Goldman Sachs Access Investment Grade Corporate Bond ETF
 GIGL,etf_flag,Goldman Sachs Corporate Bond ETF
