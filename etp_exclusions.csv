@@ -61,6 +61,7 @@ ACLZ,etf_flag,Corgi ACLS 2x Daily ETF
 ACMG,etf_flag,American Century Mid Cap Growth Insights ETF
 ACMM,etf_flag,Corgi ACMR 2x Daily ETF
 ACOM,etf_flag,Harbor Active Commodity ETF
+ACOR,etf_flag,Allspring Large Cap Core Fund
 ACQQ,etf_flag,ProShares Nasdaq-100 Autocallable Income ETF
 ACRT,etf_flag,ProShares Russell 2000 Autocallable Income ETF
 ACSG,etf_flag,American Century Small Cap Growth Insights ETF
@@ -243,6 +244,7 @@ APFS,etf_flag,Artisan Focus Fund: ETF Class Shares
 APHG,etf_flag,Leverage Shares 2X Long APH Daily ETF
 APHU,etf_flag,T-REX 2X Long APH Daily Target ETF
 APIE,etf_flag,ActivePassive International Equity ETF
+APLG,etf_flag,Allspring Premier Large Company Growth Fund
 APLU,etf_flag,Allspring Core Plus ETF
 APLX,etf_flag,Tradr 2X Long APLD Daily ETF
 APLY,etf_flag,YieldMax AAPL Option Income Strategy ETF
@@ -744,6 +746,7 @@ BUYW,etf_flag,Main BuyWrite ETF
 BUYZ,etf_flag,Franklin Disruptive Commerce ETF
 BUZZ,etf_flag,VanEck Social Sentiment ETF
 BVAL,etf_flag,Bluemonte Large Cap Value ETF
+BWEM,etf_flag,Brickworks Extended Market ETF
 BWET,etf_flag,Breakwave Tanker Shipping ETF
 BWLB,etf_flag,Brandywine Large Cap ETF
 BWQG,etf_flag,BWM Quality Growth ETF
@@ -1320,6 +1323,9 @@ DRMY,etf_flag,XFUNDS Memory Income ETF
 DRN,etf_flag,Direxion Daily Real Estate Bull 3X ETF
 DRNZ,etf_flag,REX Drone ETF
 DRSK,etf_flag,Aptus Defined Risk ETF
+DRTG,etf_flag,WisdomTree Structured Gold Fund
+DRTU,etf_flag,WisdomTree Unconstrained Defined Outcome Fund
+DRTW,etf_flag,WisdomTree U.S. Core Defined Outcome Fund
 DRUP,etf_flag,GraniteShares Nasdaq Select Disruptors ETF
 DRV,etf_flag,Direxion Daily Real Estate Bear 3X ETF
 DRVR,etf_flag,Amplify S&P 500 Dividend Drivers ETF
@@ -2391,6 +2397,7 @@ HUSV,etf_flag,First Trust Horizon Managed Volatility Domestic ETF
 HUTG,etf_flag,Leverage Shares 2X Long HUT Daily ETF
 HVAC,etf_flag,AdvisorShares HVAC and Industrials ETF
 HWGV,etf_flag,Hotchkis & Wiley Global Value Fund
+HWHY,etf_flag,Hotchkis & Wiley High Yield Fund
 HWIV,etf_flag,Hotchkis & Wiley International Value Fund
 HWMV,etf_flag,Hotchkis & Wiley Mid-Cap Value Fund
 HWO,etf_flag,Hotchkis & Wiley Opportunities Fund
@@ -2854,6 +2861,7 @@ JHHY,etf_flag,John Hancock High Yield ETF
 JHID,etf_flag,John Hancock International High Dividend ETF
 JHLN,etf_flag,John Hancock Global Senior Loan ETF
 JHMB,etf_flag,John Hancock Mortgage-Backed Securities ETF
+JHMC,etf_flag,John Hancock Multi Asset Credit ETF
 JHMD,etf_flag,John Hancock Multifactor Developed International ETF
 JHML,etf_flag,John Hancock Multifactor Large Cap ETF
 JHMM,etf_flag,John Hancock Multifactor Mid Cap ETF
@@ -3447,7 +3455,6 @@ MVV,etf_flag,ProShares Ultra MidCap400
 MWHS,etf_flag,Skylar Electricity Futures ETF
 MXI,etf_flag,iShares Global Materials ETF
 MXLL,etf_flag,Leverage Shares 2X Long MXL Daily ETF
-MYCF,etf_flag,State Street My2026 Corporate Bond ETF
 MYCG,etf_flag,State Street My2027 Corporate Bond ETF
 MYCH,etf_flag,State Street My2028 Corporate Bond ETF
 MYCI,etf_flag,State Street My2029 Corporate Bond ETF
@@ -3465,7 +3472,6 @@ MYHD,etf_flag,State Street My2030 High Yield Corporate Bond ETF
 MYHE,etf_flag,State Street My2031 High Yield Corporate Bond ETF
 MYHF,etf_flag,State Street My2032 High Yield Corporate Bond ETF
 MYLD,etf_flag,Cambria Micro and SmallCap Shareholder Yield ETF
-MYMF,etf_flag,State Street My2026 Municipal Bond ETF
 MYMG,etf_flag,State Street My2027 Municipal Bond ETF
 MYMH,etf_flag,State Street My2028 Municipal Bond ETF
 MYMI,etf_flag,State Street My2029 Municipal Bond ETF
@@ -4080,6 +4086,7 @@ QBTZ,etf_flag,Defiance Daily Target 2x Short QBTS ETF
 QBUF,etf_flag,Innovator Nasdaq-100 10 Buffer ETF Quarterly
 QBUL,etf_flag,TrueShares Quarterly Bull Hedge ETF
 QBY,etf_flag,GraniteShares YieldBoost QBTS ETF
+QC,etf_flag,Roundhill Quantum Computing ETF
 QCAP,etf_flag,FT Vest Nasdaq-100 Conservative Buffer ETF - April
 QCJA,etf_flag,FT Vest Nasdaq-100 Conservative Buffer ETF - January
 QCJL,etf_flag,FT Vest Nasdaq-100 Conservative Buffer ETF - July
@@ -4829,6 +4836,7 @@ STOT,etf_flag,State Street DoubleLine Short Duration Total Return Tactical ETF
 STOX,etf_flag,Horizon Core Equity ETF
 STPZ,etf_flag,PIMCO 1-5 Year U.S. TIPS Index Exchange-Traded Fund
 STRN,etf_flag,SMART Trend 25 ETF
+STSY,etf_flag,iShares Systematic Treasury Active ETF
 STXD,etf_flag,Strive 1000 Dividend Growth ETF
 STXE,etf_flag,Strive Emerging Markets Ex-China ETF
 STXF,etf_flag,Strive 500 ETF
@@ -5567,6 +5575,7 @@ WNDR,etf_flag,Corgi Travel & Leisure ETF
 WNTR,etf_flag,YieldMax MSTR Short Option Income Strategy ETF
 WOMN,etf_flag,Impact Shares Women's Empowerment ETF
 WOOD,etf_flag,iShares Global Timber & Forestry ETF
+WQLC,etf_flag,Wermers Quantitative U.S. Large Cap ETF
 WQTM,etf_flag,WisdomTree Quantum Computing Fund
 WR,etf_flag,Corgi U.S. War Machine ETF
 WRND,etf_flag,NYLIM Global Equity R&D Leaders ETF
