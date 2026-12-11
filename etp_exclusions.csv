@@ -542,6 +542,7 @@ BIS,etf_flag,ProShares UltraShort Nasdaq Biotechnology
 BITA,etf_flag,iShares Bitcoin Premium Income ETF
 BITB,etf_flag,Bitwise Bitcoin ETF 
 BITC,etf_flag,Bitwise Trendwise Bitcoin and Treasuries Rotation Strategy ETF
+BITH,etf_flag,3x Bitcoin ETF
 BITI,etf_flag,ProShares Short Bitcoin ETF
 BITO,etf_flag,ProShares Bitcoin ETF
 BITQ,etf_flag,Bitwise Crypto Industry Innovators ETF
@@ -788,6 +789,7 @@ CATF,etf_flag,American Century California Municipal Bond ETF
 CATG,etf_flag,Leverage Shares 2X Long CAT Daily ETF
 CATH,etf_flag,Global X S&P 500 Catholic Values ETF
 CAUG,etf_flag,Corgi U.S. Equities 15% Structured Buffer ETF - August Series
+CAV,etf_flag,VanEck California 0-5 Year Muni Ladder ETF
 CAYN,etf_flag,Calamos Least-Of Autocallable Income ETF
 CBIL,etf_flag,Corgi 3-12 Month T-Bill ETF
 CBLS,etf_flag,Clough Hedged Equity ETF
@@ -1082,7 +1084,9 @@ CVSM,etf_flag,CresAlta Small and Mid-Cap ETF
 CVY,etf_flag,Invesco Zacks Multi-Asset Income ETF
 CWB,etf_flag,State Street SPDR Bloomberg Convertible Securities ETF
 CWEB,etf_flag,Direxion Daily CSI China Internet Index Bull 2X ETF
+CWEM,etf_flag,Causeway Emerging Markets Equity ETF
 CWI,etf_flag,State Street SPDR MSCI ACWI ex-US ETF
+CWIE,etf_flag,Causeway International Equity ETF
 CWPD,etf_flag,CWP Premium Dividend ETF
 CWPG,etf_flag,CWP Premium Growth ETF
 CWS,etf_flag,AdvisorShares Focused Equity ETF
@@ -1252,6 +1256,7 @@ DINK,etf_flag,Roundhill S&P 500 Defensive Income ETF
 DINT,etf_flag,Davis Select International ETF
 DIPR,etf_flag,Corgi Space & Satellite Communications ETF
 DIPS,etf_flag,YieldMax Short NVDA Option Income Strategy ETF
+DIRT,etf_flag,Northern Trust Rare Earth & Critical Metals ETF
 DISK,etf_flag,Tema Memory ETF
 DISV,etf_flag,Dimensional International Small Cap Value ETF
 DIV,etf_flag,Global X Super Dividend ETF
@@ -1377,6 +1382,7 @@ DWLD,etf_flag,Davis Select Worldwide ETF
 DWM,etf_flag,WisdomTree International Equity Fund
 DWMF,etf_flag,WisdomTree International Multifactor Fund
 DWSH,etf_flag,AdvisorShares Dorsey Wright Short ETF
+DWTS,etf_flag,"Medium-Term Senior Notes, Series N, REX 3x Inverse Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046"
 DWUS,etf_flag,AdvisorShares Dorsey Wright FSM US Core ETF
 DWWN,etf_flag,Principal Long Duration ETF
 DWX,etf_flag,State Street SPDR S&P International Dividend ETF
@@ -1581,6 +1587,7 @@ ETHA,etf_flag,iShares Ethereum Trust ETF
 ETHB,etf_flag,iShares Staked Ethereum Trust ETF
 ETHD,etf_flag,ProShares UltraShort Ether ETF
 ETHE,etf_flag,Grayscale Ethereum Staking ETF Shares
+ETHK,etf_flag,3x Ether ETF
 ETHO,etf_flag,Amplify Etho Climate Leadership U.S. ETF
 ETHT,etf_flag,ProShares Ultra Ether ETF
 ETHU,etf_flag,2x Ether ETF
@@ -2057,7 +2064,6 @@ GARY,etf_flag,Mango Growth ETF
 GASZ,etf_flag,Corgi Natural Gas Power & Turbines ETF
 GAUG,etf_flag,FT Vest U.S. Equity Moderate Buffer ETF - August
 GAVA,etf_flag,Grayscale Avalanche Staking ETF
-GBHI,etf_flag,Gabelli High Income ETF
 GBIL,etf_flag,Goldman Sachs Access Treasury 0-1 Year ETF
 GBND,etf_flag,Goldman Sachs Core Bond ETF
 GBTC,etf_flag,Grayscale Bitcoin Trust (BTC)
@@ -2140,6 +2146,7 @@ GLDB,etf_flag,IDX Alternative FIAT ETF
 GLDI,etf_flag,"ETRACS Gold Shares Covered Call ETNs due February 2, 2033"
 GLDM,etf_flag,SPDR Gold MiniShares Trust
 GLDN,etf_flag,Nicholas Gold Income ETF
+GLDU,etf_flag,3x Gold ETF
 GLDW,etf_flag,Roundhill Gold WeeklyPay ETF
 GLIN,etf_flag,VanEck India Growth Leaders ETF
 GLIX,etf_flag,Lazard Listed Infrastructure ETF
@@ -2267,6 +2274,7 @@ GVIP,etf_flag,Goldman Sachs Hedge Industry VIP ETF
 GVLE,etf_flag,Goldman Sachs Value Opportunities ETF
 GVLU,etf_flag,Gotham 1000 Value ETF
 GVUS,etf_flag,Goldman Sachs MarketBeta Russell 1000 Value Equity ETF
+GWTT,etf_flag,Northern Trust US Gigawatt ETF
 GWX,etf_flag,State Street SPDR S&P International Small Cap ETF
 GXC,etf_flag,State Street SPDR S&P China ETF
 GXDW,etf_flag,Global X Dorsey Wright Thematic ETF
@@ -3487,6 +3495,7 @@ NANR,etf_flag,State Street SPDR S&P North American Natural Resources ETF
 NAPR,etf_flag,Innovator Growth-100 Power Buffer ETF - April
 NASA,etf_flag,Tema Space Innovators ETF
 NATO,etf_flag,Themes Transatlantic Defense ETF
+NATX,etf_flag,3x Natural Gas ETF
 NAUG,etf_flag,Innovator Growth-100 Power Buffer ETF - August
 NBCE,etf_flag,Neuberger China Equity ETF
 NBCM,etf_flag,Neuberger Commodity Strategy ETF
@@ -3650,6 +3659,7 @@ NYF,etf_flag,iShares New York Muni Bond ETF
 NYM,etf_flag,AB New York Intermediate Municipal ETF
 NYNY,etf_flag,Corgi NYC Based ETF
 NYSX,etf_flag,Global X NYSE 100 ETF
+NYV,etf_flag,VanEck New York 0-5 Year Muni Ladder ETF
 NYYY,etf_flag,xETFs NVDA Daily Income ETF
 NZAC,etf_flag,State Street SPDR MSCI ACWI Climate Paris Aligned ETF
 OACP,etf_flag,OneAscent Core Plus Bond ETF
@@ -3696,6 +3706,7 @@ OILD,etf_flag,MicroSectors Oil & Gas Exp. & Prod. -3x Inverse Leveraged ETN
 OILK,etf_flag,ProShares K-1 Free Crude Oil ETF
 OILT,etf_flag,Texas Capital Texas Oil Index ETF
 OILU,etf_flag,MicroSectors Oil & Gas Exp. & Prod. 3x Leveraged ETN
+OILY,etf_flag,3x Crude Oil ETF
 OKLC,etf_flag,Corgi OKLO 2x Daily ETF
 OKLL,etf_flag,Defiance Daily Target 2x Long OKLO ETF
 OKTG,etf_flag,Leverage Shares 2X Long OKTA Daily ETF
@@ -3964,6 +3975,7 @@ PRAM,etf_flag,Defiance Memory & Photonics ETF
 PRAY,etf_flag,FIS Christian Stock Fund
 PRCS,etf_flag,Parnassus Core Select ETF
 PREF,etf_flag,Principal Spectrum Preferred Securities Active ETF
+PREI,etf_flag,PGIM US Real Estate ETF
 PRF,etf_flag,Invesco RAFI US 1000 ETF
 PRFD,etf_flag,PIMCO Preferred and Capital Securities Active Exchange-Traded Fund
 PRFZ,etf_flag,Invesco RAFI US 1500 Small-Mid ETF
@@ -4617,6 +4629,7 @@ SLQD,etf_flag,iShares 0-5 Year Investment Grade Corporate Bond ETF
 SLTY,etf_flag,YieldMax Ultra Short Option Income Strategy ETF
 SLV,etf_flag,iShares Silver Trust
 SLVI,etf_flag,NEOS Silver High Income ETF
+SLVK,etf_flag,3x Silver ETF
 SLVO,etf_flag,"ETRACS Silver Shares Covered Call ETNs due April 21, 2033"
 SLVP,etf_flag,iShares MSCI Global Silver and Metals Miners ETF
 SLVR,etf_flag,Sprott Silver Miners & Physical Silver ETF
@@ -5336,6 +5349,7 @@ UUUG,etf_flag,Leverage Shares 2X Long UUUU Daily ETF
 UVIX,etf_flag,2x Long VIX Futures ETF
 UVXY,etf_flag,ProShares Ultra VIX Short Term Futures ETF
 UWM,etf_flag,ProShares Ultra Russell2000
+UWTU,etf_flag,"Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046"
 UX,etf_flag,Roundhill Uranium ETF
 UXAP,etf_flag,FT Vest U.S. Equity Uncapped Accelerator ETF - April
 UXI,etf_flag,ProShares Ultra Industrials
@@ -5504,6 +5518,7 @@ VUSB,etf_flag,Vanguard Ultra-Short Bond ETF
 VUSE,etf_flag,Vident U.S. Equity Strategy ETF
 VUSG,etf_flag,Vanguard Wellington U.S. Growth Active ETF
 VUSI,etf_flag,Voya Ultra Short Income ETF
+VUSM,etf_flag,Vanguard U.S. Small-Mid Cap Active ETF
 VUSV,etf_flag,Vanguard Wellington U.S. Value Active ETF
 VV,etf_flag,Vanguard Morningstar Large-Cap ETF
 VVPL,etf_flag,Vulcan Value Partners ETF
