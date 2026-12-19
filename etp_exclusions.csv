@@ -395,7 +395,6 @@ BAB,etf_flag,Invesco Taxable Municipal Bond ETF
 BABC,etf_flag,Corgi BABA 2x Daily ETF
 BABO,etf_flag,YieldMax BABA Option Income Strategy ETF
 BABU,etf_flag,Direxion Daily BABA Bull 2X ETF
-BABW,etf_flag,Roundhill BABA WeeklyPay ETF
 BABX,etf_flag,GraniteShares 2x Long BABA Daily ETF
 BAFE,etf_flag,Brown Advisory Flexible Equity ETF
 BAGX,etf_flag,EA Bridgeway Aggressive Investors ETF
@@ -471,8 +470,6 @@ BCTK,etf_flag,Baron Technology ETF
 BCUS,etf_flag,Bancreek U.S. Large Cap ETF
 BD,etf_flag,Russell Investments Core Plus Bond ETF
 BDBT,etf_flag,Bluemonte Core Bond ETF
-BDCX,etf_flag,"ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050"
-BDCZ,etn_name,"ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041"
 BDEC,etf_flag,Innovator U.S. Equity Buffer ETF - December
 BDGS,etf_flag,Bridges Capital Tactical ETF
 BDIV,etf_flag,AAM Brentview Dividend Growth ETF
@@ -486,6 +483,7 @@ BEEX,etf_flag,The Beehive ETF
 BEEZ,etf_flag,Honeytree U.S. Equity ETF
 BEG,etf_flag,Leverage Shares 2x Long BE Daily ETF
 BEGS,etf_flag,Rareview 2x Bull Cryptocurrency & Precious Metals ETF
+BELW,etf_flag,Airo Bellwether ETF
 BEMB,etf_flag,iShares J.P. Morgan Broad USD Emerging Markets Bond ETF
 BEMD,etf_flag,BNY Mellon Emerging Markets Debt ETF
 BENJ,etf_flag,Horizon Landmark ETF
@@ -647,7 +645,6 @@ BRIF,etf_flag,FIS Bright Portfolios Focused Equity ETF
 BRKC,etf_flag,YieldMax BRK.B Option Income Strategy ETF
 BRKL,etf_flag,Corgi BRKB 2x Daily ETF
 BRKU,etf_flag,Direxion Daily BRKB Bull 2X ETF
-BRKW,etf_flag,Roundhill BRKB WeeklyPay ETF
 BRLN,etf_flag,iShares Floating Rate Loan Active ETF
 BRNY,etf_flag,Burney U.S. Factor Rotation ETF
 BROL,etf_flag,Baron Risk Optimized Large Cap ETF
@@ -660,7 +657,6 @@ BRZL,etf_flag,MicroSectors 3x Long Brazil ETNs
 BRZU,etf_flag,Direxion Daily Brazil Bull 2X ETF
 BRZX,etf_flag,Corgi Brazil 2x Daily ETF
 BSCA,etf_flag,Invesco BulletShares 2036 Corporate Bond ETF
-BSCQ,etf_flag,Invesco BulletShares 2026 Corporate Bond ETF
 BSCR,etf_flag,Invesco BulletShares 2027 Corporate Bond ETF
 BSCS,etf_flag,Invesco BulletShares 2028 Corporate Bond ETF
 BSCT,etf_flag,Invesco BulletShares 2029 Corporate Bond ETF
@@ -673,7 +669,6 @@ BSCZ,etf_flag,Invesco BulletShares 2035 Corporate Bond ETF
 BSEP,etf_flag,Innovator U.S. Equity Buffer ETF - September
 BSGR,etf_flag,Invesco BulletShares 2027 Treasury Bond ETF
 BSGT,etf_flag,Invesco BulletShares 2029 Treasury Bond ETF
-BSJQ,etf_flag,Invesco BulletShares 2026 High Yield Corporate Bond ETF
 BSJR,etf_flag,Invesco BulletShares 2027 High Yield Corporate Bond ETF
 BSJS,etf_flag,Invesco BulletShares 2028 High Yield Corporate Bond ETF
 BSJT,etf_flag,Invesco BulletShares 2029 High Yield Corporate Bond ETF
@@ -685,7 +680,6 @@ BSJY,etf_flag,Invesco BulletShares 2034 High Yield Corporate Bond ETF
 BSMA,etf_flag,Invesco BulletShares 2036 Municipal Bond ETF
 BSMC,etf_flag,Brandes U.S. Small-Mid Cap Value ETF
 BSML,etf_flag,BNY Mellon Small Cap ETF
-BSMQ,etf_flag,Invesco BulletShares 2026 Municipal Bond ETF
 BSMR,etf_flag,Invesco BulletShares 2027 Municipal Bond ETF
 BSMS,etf_flag,Invesco BulletShares 2028 Municipal Bond ETF
 BSMT,etf_flag,Invesco BulletShares 2029 Municipal Bond ETF
@@ -762,7 +756,6 @@ BYRE,etf_flag,Principal Real Estate Active Opportunities ETF
 BZQ,etf_flag,ProShares UltraShort MSCI Brazil Capped
 BZZ,etf_flag,Corgi Drones & Urban Air Mobility ETF
 CAAA,etf_flag,First Trust AAA CMBS ETF
-CABZ,etf_flag,"Roundhill Robotaxi, Autonomous Vehicles & Technology ETF"
 CAFG,etf_flag,Pacer US Small Cap Cash Cows Growth Leaders ETF
 CAFX,etf_flag,Congress Intermediate Bond ETF
 CAGE,etf_flag,Calamos Autocallable Growth ETF
@@ -839,7 +832,6 @@ CDPI,etf_flag,Columbia High Dividend Premium Income ETF
 CDX,etf_flag,Simplify High Yield ETF
 CEF,etf_flag,Sprott Physical Gold and Silver Trust Units
 CEFA,etf_flag,Global X S&P Catholic Values Developed ex-U.S. ETF
-CEFD,etf_flag,ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN
 CEFS,etf_flag,Saba Opportunistically Hedged Closed-End Funds ETF
 CEFZ,etf_flag,RiverNorth Active Income ETF
 CEGX,etf_flag,Tradr 2X Long CEG Daily ETF
@@ -933,7 +925,7 @@ CMBO,etf_flag,Wayfinder Dynamic U.S. Interest Rate ETF
 CMBS,etf_flag,iShares CMBS Bond ETF
 CMCI,etf_flag,VanEck CMCI Commodity Strategy ETF
 CMDT,etf_flag,PIMCO Commodity and Bond Strategy Active Exchange-Traded Fund
-CMDY,etf_flag,iShares Bloomberg Roll Select Commodity Strategy ETF
+CMDY,etf_flag,iShares Bloomberg Enhanced Roll Yield Commodity Strategy ETF
 CMF,etf_flag,iShares California Muni Bond ETF
 CNAV,etf_flag,Mohr Company Nav ETF
 CNBS,etf_flag,Amplify Seymour Cannabis ETF
@@ -971,7 +963,6 @@ CORD,etf_flag,T-REX 2X Inverse CRWV Daily Target ETF
 CORN,etf_flag,Teucrium Corn Fund ETV
 CORO,etf_flag,iShares International Country Rotation Active ETF
 CORP,etf_flag,PIMCO Investment Grade Corporate Bond Exchange-Traded Fund
-COSW,etf_flag,Roundhill COST WeeklyPay ETF
 COTG,etf_flag,Leverage Shares 2X Long COST Daily ETF
 COWG,etf_flag,Pacer US Large Cap Cash Cows Growth Leaders ETF
 COWS,etf_flag,Amplify Cash Flow Dividend Leaders ETF
@@ -2050,6 +2041,7 @@ FXY,etf_flag,Invesco CurrencyShares Japanese Yen Trust
 FXZ,etf_flag,First Trust Materials AlphaDEX Fund
 FYC,etf_flag,First Trust Small Cap Growth AlphaDEX Fund
 FYEE,etf_flag,Fidelity Yield Enhanced Equity ETF
+FYEG,etf_flag,Fidelity Yield Enhanced Gold ETF
 FYLD,etf_flag,Cambria Foreign Shareholder Yield ETF
 FYT,etf_flag,First Trust Small Cap Value AlphaDEX Fund
 FYX,etf_flag,First Trust Small Cap Core AlphaDEX Fund
@@ -2152,7 +2144,6 @@ GLDI,etf_flag,"ETRACS Gold Shares Covered Call ETNs due February 2, 2033"
 GLDM,etf_flag,SPDR Gold MiniShares Trust
 GLDN,etf_flag,Nicholas Gold Income ETF
 GLDU,etf_flag,3x Gold ETF
-GLDW,etf_flag,Roundhill Gold WeeklyPay ETF
 GLIN,etf_flag,VanEck India Growth Leaders ETF
 GLIX,etf_flag,Lazard Listed Infrastructure ETF
 GLL,etf_flag,ProShares UltraShort Gold
@@ -2320,7 +2311,6 @@ HCRB,etf_flag,Hartford Core Bond ETF
 HDEF,etf_flag,Xtrackers MSCI EAFE High Dividend Yield Equity ETF
 HDG,etf_flag,ProShares Hedge Replication ETF
 HDGE,etf_flag,Ranger Equity Bear Bear ETF
-HDLB,etf_flag,"ETRACS Monthly Pay 2xLeveraged US High Dividend Low Volatility ETN Series B due September 30, 2044"
 HDMV,etf_flag,First Trust Horizon Managed Volatility Developed International ETF
 HDUS,etf_flag,Hartford Disciplined US Equity ETF
 HDV,etf_flag,iShares Core High Dividend ETF
@@ -2577,7 +2567,6 @@ IEUS,etf_flag,iShares MSCI Europe Small-Cap ETF
 IEV,etf_flag,iShares Europe ETF
 IEZ,etf_flag,iShares U.S. Oil Equipment & Services ETF
 IFEB,etf_flag,Innovator International Developed Power Buffer ETF  February
-IFED,etf_flag,ETRACS IFED Invest with the Fed TR Index ETN
 IFGL,etf_flag,iShares International Developed Real Estate ETF
 IFLN,etf_flag,Invesco Bloomberg Enhanced Fallen Angels ETF
 IFLO,etf_flag,VictoryShares International Free Cash Flow ETF
@@ -2850,6 +2839,7 @@ JELH,etf_flag,Janus Henderson Equity Linked High Income ETF
 JELM,etf_flag,Janus Henderson Equity Linked Moderate Income ETF
 JEMA,etf_flag,JPMorgan ActiveBuilders Emerging Markets Equity ETF
 JEMB,etf_flag,Janus Henderson Emerging Markets Debt Hard Currency ETF
+JEMP,etf_flag,JOHCM Emerging Markets ETF
 JEPI,etf_flag,JPMorgan Equity Premium Income ETF
 JEPQ,etf_flag,JPMorgan Nasdaq Equity Premium Income ETF
 JETD,etf_flag,MAX Airlines -3X Inverse Leveraged ETNs
@@ -2905,6 +2895,7 @@ JNUG,etf_flag,Direxion Daily Junior Gold Miners Index Bull 2X ETF
 JOBC,etf_flag,Corgi JOBY 2x Daily ETF
 JOBX,etf_flag,Tradr 2X Long JOBY Daily ETF
 JOET,etf_flag,Virtus NYSE Terranova U.S. Quality Momentum ETF
+JOHI,etf_flag,JOHCM International Opportunities ETF
 JOJO,etf_flag,ATAC Credit Rotation ETF
 JOUL,etf_flag,Corgi High Voltage Grid Equipment ETF
 JOYT,etf_flag,JPMorgan Equity and Options Total Return ETF
@@ -2961,6 +2952,7 @@ JUNT,etf_flag,AllianzIM U.S. Large Cap Buffer10 Jun ETF
 JUNW,etf_flag,AllianzIM U.S. Large Cap Buffer20 Jun ETF
 JUNZ,etf_flag,TrueShares Structured Outcome (June) ETF
 JUSA,etf_flag,JPMorgan U.S. Research Enhanced Large Cap ETF
+JUSE,etf_flag,JPMorgan U.S. Analyst ETF
 JUST,etf_flag,Goldman Sachs JUST U.S. Large Cap Equity ETF
 JVAL,etf_flag,JPMorgan U.S. Value Factor ETF
 JXI,etf_flag,iShares Global Utilities ETF
@@ -3204,7 +3196,6 @@ LYTE,etf_flag,Roundhill Photonics & Optics ETF
 MAAY,etf_flag,GraniteShares YieldBOOST MARA ETF
 MADE,etf_flag,iShares U.S. Manufacturing ETF
 MAGA,etf_flag,Truth Social America First ETF
-MAGC,etf_flag,Roundhill China Magnificent Seven ETF
 MAGG,etf_flag,Madison Aggregate Bond ETF
 MAGP,etf_flag,Roundhill Magnificent Seven Plus ETF
 MAGS,etf_flag,Roundhill Magnificent Seven ETF
@@ -3337,7 +3328,6 @@ MLPA,etf_flag,Global X MLP ETF
 MLPB,etn_name,"ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040"
 MLPD,etf_flag,Global X MLP & Energy Infrastructure Covered Call ETF
 MLPI,etf_flag,NEOS MLP & Energy Infrastructure High Income ETF
-MLPR,etf_flag,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN
 MLPX,etf_flag,Global X MLP & Energy Infrastructure ETF
 MLRG,etf_flag,iShares MSCI USA ETF
 MLRX,etf_flag,iShares MSCI USA Select Screened ETF
@@ -3466,7 +3456,6 @@ MVFG,etf_flag,Monarch Volume Factor Global Unconstrained Index ETF
 MVLL,etf_flag,GraniteShares 2x Long MRVL Daily ETF
 MVPA,etf_flag,Miller Value Partners Appreciation ETF
 MVPL,etf_flag,Miller Value Partners Leverage ETF
-MVRL,etf_flag,ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN
 MVV,etf_flag,ProShares Ultra MidCap400
 MWHS,etf_flag,Skylar Electricity Futures ETF
 MXI,etf_flag,iShares Global Materials ETF
@@ -3539,7 +3528,6 @@ NECK,etf_flag,xETFs AI Bottlenecks ETF
 NEHI,etf_flag,NEOS Ethereum High Income ETF
 NELS,etf_flag,Nelson Select ETF
 NEMD,etf_flag,Neuberger Emerging Markets Debt Hard Currency ETF
-NERD,etf_flag,Roundhill Video Games ETF
 NETG,etf_flag,Leverage Shares 2X Long NET Daily ETF
 NETL,etf_flag,Colterpoint Net Lease Real Estate ETF
 NEWZ,etf_flag,StockSnips AI-Powered Sentiment US All Cap ETF
@@ -3547,7 +3535,6 @@ NFEB,etf_flag,Innovator Growth-100 Power Buffer ETF - February
 NFLP,etf_flag,Kurv Yield Premium Strategy Netflix (NFLX) ETF
 NFLT,etf_flag,Virtus Newfleet Multi-Sector Bond ETF
 NFLU,etf_flag,T-Rex 2X Long NFLX Daily Target ETF
-NFLW,etf_flag,Roundhill NFLX WeeklyPay ETF
 NFLY,etf_flag,YieldMax NFLX Option Income Strategy ETF
 NFRA,etf_flag,Northern Trust STOXX Global Broad Infrastructure ETF
 NFRX,etf_flag,Harrison Street Infrastructure Active ETF
@@ -3868,7 +3855,6 @@ PFEB,etf_flag,Innovator U.S. Equity Power Buffer ETF - February
 PFF,etf_flag,iShares Preferred and Income Securities ETF
 PFFA,etf_flag,Virtus InfraCap U.S. Preferred Stock ETF
 PFFD,etf_flag,Global X U.S. Preferred ETF
-PFFL,etn_name,"ETRACS 2xMonthly Pay Leveraged Preferred Stock Index ETN due September 25, 2048"
 PFFR,etf_flag,InfraCap REIT Preferred ETF
 PFFV,etf_flag,Global X Variable Rate Preferred ETF
 PFI,etf_flag,Invesco Dorsey Wright Financial Momentum ETF
@@ -4666,7 +4652,6 @@ SMDD,etf_flag,UltraPro Short MidCap400
 SMDV,etf_flag,ProShares Russell 2000 Dividend Growers ETF
 SMDX,etf_flag,Intech S&P Small-Mid Cap Diversified Alpha ETF
 SMH,etf_flag,VanEck Semiconductor ETF
-SMHB,etn_name,ETRACS Monthly Pay 2x Leveraged Small Cap High Dividend ETN Series B
 SMHC,etf_flag,VanEck China Semiconductor ETF
 SMHD,etf_flag,MicroSectors -3x Short Semiconductor ETNs
 SMHU,etf_flag,MicroSectors 3x Long Semiconductor ETNs
@@ -5184,7 +5169,6 @@ TSSD,etf_flag,Truth Social American Security & Defense ETF
 TSUI,etf_flag,21Shares Sui Staking ETF
 TSXD,etf_flag,Direxion Daily Semiconductors Top 5 Bear 2X ETF
 TSXU,etf_flag,Direxion Daily Semiconductors Top 5 Bull 2X ETF
-TSYW,etf_flag,Roundhill Treasury Bond WeeklyPay ETF
 TSYX,etf_flag,TSPY Lift ETF
 TSYY,etf_flag,GraniteShares YieldBOOST TSLA ETF
 TTDU,etf_flag,T-REX 2X Long TTD Daily Target ETF
@@ -5226,7 +5210,6 @@ UAE,etf_flag,iShares MSCI UAE ETF
 UAPR,etf_flag,Innovator U.S. Equity Ultra Buffer ETF - April
 UAUG,etf_flag,Innovator U.S. Equity Ultra Buffer ETF - August
 UB,etf_flag,Corgi FTSE U.S. Treasury Bond ETF
-UBEW,etf_flag,Roundhill UBER WeeklyPay ETF
 UBIQ,etf_flag,AAM Ubiquitous ETF
 UBND,etf_flag,VictoryShares Core Plus Bond ETF
 UBOT,etf_flag,"Direxion Daily Robotics, Artificial Intelligence & Automation Index Bull 2X ETF"
@@ -5235,7 +5218,6 @@ UBRL,etf_flag,GraniteShares 2x Long UBER Daily ETF
 UBT,etf_flag,ProShares Ultra 20 Year Treasury
 UCBG,etf_flag,State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF
 UCC,etf_flag,ProShares Ultra Consumer Discretionary
-UCIB,etn_name,"ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038"
 UCO,etf_flag,ProShares Ultra Bloomberg Crude Oil
 UCON,etf_flag,First Trust Smith Unconstrained Bond ETF
 UCOP,etf_flag,ProShares Ultra Copper K-1 Free ETF
@@ -5276,7 +5258,6 @@ UN,etf_flag,Corgi UNH 2x Daily ETF
 UNG,etf_flag,United States Natural Gas Fund LP
 UNHG,etf_flag,Leverage Shares 2X Long UNH Daily ETF
 UNHU,etf_flag,Direxion Daily UNH Bull 2X ETF
-UNHW,etf_flag,Roundhill UNH WeeklyPay ETF
 UNIY,etf_flag,WisdomTree Voya Yield Enhanced USD Universal Bond Fund
 UNL,etf_flag,United States 12 Month Natural Gas Fund
 UNOV,etf_flag,Innovator U.S. Equity Ultra Buffer ETF - November
@@ -5361,7 +5342,6 @@ UVIX,etf_flag,2x Long VIX Futures ETF
 UVXY,etf_flag,ProShares Ultra VIX Short Term Futures ETF
 UWM,etf_flag,ProShares Ultra Russell2000
 UWTU,etf_flag,"Medium-Term Senior Notes, Series N, REX 3x Long Crude Oil No K-1 ETNs linked to the MerQube WTI Crude Futures Enhanced Index due December 7, 2046"
-UX,etf_flag,Roundhill Uranium ETF
 UXAP,etf_flag,FT Vest U.S. Equity Uncapped Accelerator ETF - April
 UXI,etf_flag,ProShares Ultra Industrials
 UXJA,etf_flag,FT Vest U.S. Equity Uncapped Accelerator ETF - January
@@ -5542,6 +5522,7 @@ VYLD,etf_flag,"Inverse VIX Short-Term Futures ETNs due March 22, 2045"
 VYM,etf_flag,Vanguard High Dividend Yield ETF
 VYMI,etf_flag,Vanguard International High Dividend Yield ETF
 WABF,etf_flag,Western Asset Bond ETF
+WAGI,etf_flag,WisdomTree AI Infrastructure Fund
 WAGN,etf_flag,Pabrai Wagons ETF
 WAMA,etf_flag,WisdomTree US Adaptive Moving Average Fund
 WANT,etf_flag,Direxion Daily Consumer Discretionary Bull 3X ETF
@@ -5579,7 +5560,6 @@ WEAT,etf_flag,Teucrium Wheat Fund ETV
 WEBL,etf_flag,Direxion Daily Dow Jones Internet Bull 3X ETF
 WEBS,etf_flag,Direxion Daily Dow Jones Internet Bear 3X ETF
 WEBX,etf_flag,Corgi Chinese Internet 2x Daily ETF
-WEED,etf_flag,Roundhill Cannabis ETF
 WEEI,etf_flag,Westwood Salient Enhanced Energy Income ETF
 WEEK,etf_flag,Roundhill Weekly T-Bill ETF
 WEEL,etf_flag,Peerless Option Income Wheel ETF
@@ -5651,7 +5631,6 @@ XBIX,etf_flag,Corgi U.S. Biotech 2x Daily ETF
 XBJA,etf_flag,Innovator U.S. Equity Accelerated 9 Buffer ETF - January
 XBJL,etf_flag,Innovator U.S. Equity Accelerated 9 Buffer ETF - July
 XBOC,etf_flag,Innovator U.S. Equity Accelerated 9 Buffer ETF - October
-XBOX,etf_flag,Roundhill Ultra Short Duration No Dividend Target ETF
 XBTY,etf_flag,GraniteShares YieldBOOST Bitcoin ETF
 XC,etf_flag,WisdomTree True Emerging Markets Fund
 XCCC,etf_flag,BondBloxx CCC-Rated USD High Yield Corporate Bond ETF
